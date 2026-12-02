@@ -11,15 +11,14 @@
             "id": "2ddaf55303850f05",
             "type": "leaf",
             "state": {
-              "type": "cook",
+              "type": "markdown",
               "state": {
-                "file": "Repas/Butternut farcie aux lardons et au chèvre.cook",
-                "mode": "preview",
-                "scale": 1,
-                "currentStep": -1
+                "file": "Repas/Dip aux échalotes & ail rôtis.cook",
+                "mode": "source",
+                "source": true
               },
-              "icon": "document-cook",
-              "title": "Butternut farcie aux lardons et au chèvre"
+              "icon": "lucide-file",
+              "title": "Dip aux échalotes & ail rôtis"
             }
           }
         ]
@@ -191,7 +190,10 @@
   },
   "active": "2ddaf55303850f05",
   "lastOpenFiles": [
-    "Repas/Untitled.cook",
+    "Repas/Gnocchi aux pleurotes epinards et beurre miel.cook",
+    "Repas/Dip aux échalotes & ail rôtis.cook",
+    "Repas/Tortellinis à la sauce au potiron et à la sauge.cook",
+    "Repas/Butternut farcie aux lardons et au chèvre.cook",
     "Repas/arroz-de-pato.cook",
     "Repas/Untitled.md",
     "Repas/puree-de-saumon-pommes-de-terre-ratatouille.cook",
@@ -200,10 +202,7 @@
     "docker-compose.yml~",
     "recipes",
     "config",
-    "docker-compose.yml",
     "Menus/2026/11/S46.menu.md",
-    "Menus/2026/11/S46.menu",
-    "Menus/2026/11",
     "Menus/2026-11-03 - Test.menu.md",
     "Repas/arroz-de-pato.jpg",
     "Repas/puree-de-saumon-pommes-de-terre-ratatouille.jpg",
